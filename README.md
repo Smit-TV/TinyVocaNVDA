@@ -32,14 +32,20 @@ The [user guide](addon/doc/en/readme.html) describes everything.
 
 ## Building
 
-`python3 scripts/build_addon.py .` puts the add-on together in `dist`; with `--stage` it only makes `dist/stage`, for the tests.
-The third-party libraries are not in this repository, so a fresh clone does not build by itself. The script expects them in `build`:
+On Linux (x86-64), in a clone of this repository:
 
-* `lib`, `lib2`: dizione, tiny_voca_ru, onnxruntime 1.32.0, protobuf, flatbuffers, packaging, phonemizer-fork, espeakng-loader, num2words,
-  attrs, cloudpickle, dlinfo, typing_extensions, and `ort-cp314`: ONNX Runtime's compiled part for Python 3.14
-* `dl-vanya/src`: tiny_vanya 0.4.14
-* `native-speed`, `native-arz`: Rubber Band, FFTW, libsamplerate, Sonic, and eSpeak NG with Egyptian Arabic, for Linux
-* `win`: the Windows wheels of onnxruntime, protobuf, numpy and soundfile, unpacked, and the results of `native-windows/build.sh` in `win/out`
+```
+python3 scripts/fetch_libs.py
+python3 scripts/build_addon.py .
+```
+
+The first command gets the third-party libraries, which are not in this repository. It downloads them from their authors (PyPI, GitHub,
+Hugging Face, the Arch Linux archive), each in a fixed version whose SHA-256 is checked, and builds the few that nobody publishes ready-made.
+It is needed once. The list of everything it gets is at the top of the script. The second command makes the add-on, one file for NVDA and
+Linda, in `dist`; with `--stage` it only makes the unpacked `dist/stage`, for the tests.
+
+This needs Python 3.12 or later, a C compiler (`cc`), about 3 GB of free space, and the `zstd` program if Python is older than 3.14. The
+Windows libraries are built on Linux too, with zig, which the script downloads.
 
 ## Licenses
 

@@ -5,6 +5,7 @@
 !/addon/
 !/android/
 !/native/
+!/native-linux/
 !/native-windows/
 !/scripts/
 /native/*

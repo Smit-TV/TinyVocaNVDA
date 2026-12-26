@@ -1,7 +1,7 @@
 #!/bin/sh
 # The Windows (x64) libraries of lib/native and lib/espeakng_loader, built with zig (pip install ziglang).
 # Usage: ZIG="python -m ziglang" build.sh <sources> <output folder>. <sources> has: quickjs (quickjs-ng v0.19.0),
-# rubberband-4.0.0, sonic (nvaccess/sonic b93885dc), espeak-ng-1.52.0, arz (espeak-ng-arz.tar.gz unpacked)
+# rubberband-4.0.0, sonic (waywardgeek/sonic b93885dc), espeak-ng-1.52.0, arz (espeak-ng-arz.tar.gz unpacked)
 HERE=$(cd "$(dirname "$0")" && pwd); S=$(cd "$1" && pwd); O=$(cd "$2" && pwd)
 ZIG=${ZIG:-"python3 -m ziglang"}
 FLAGS="-target x86_64-windows-gnu -mcpu=x86_64_v2 -shared -s -DNDEBUG -fno-sanitize=undefined -w"
