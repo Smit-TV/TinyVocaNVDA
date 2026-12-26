@@ -44,7 +44,7 @@ Hugging Face, the Arch Linux archive), each in a fixed version whose SHA-256 is 
 It is needed once. The list of everything it gets is at the top of the script. The second command makes the add-on, one file for NVDA and
 Linda, in `dist`; with `--stage` it only makes the unpacked `dist/stage`, for the tests.
 
-This needs Python 3.12 or later, a C compiler (`cc`), about 3 GB of free space, and the `zstd` program if Python is older than 3.14. The
+This needs Python 3.12 or later, a C compiler (`cc`), about 2 GB of free space, and the `zstd` program if Python is older than 3.14. The
 Windows libraries are built on Linux too, with zig, which the script downloads.
 
 ## Licenses

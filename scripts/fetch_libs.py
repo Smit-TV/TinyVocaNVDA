@@ -4,7 +4,7 @@ Everything is downloaded from where its author publishes it, in one fixed versio
 The compiled libraries that nobody publishes ready-made are built from their sources: with cc for Linux, with zig for Windows.
 Needs Linux on x86-64, Python 3.12 or later, cc (gcc or clang), sh, and zstd if Python is older than 3.14.
 The result is in build/. A part that is already there is left alone, so a run that was cut can be started again;
-to make a part anew, delete its folder first. Downloads are kept in build/downloads (about 260 MB), which may be deleted."""
+to make a part anew, delete its folder first. Downloads are kept in build/downloads (about 280 MB), which may be deleted."""
 import hashlib, io, os, shutil, stat, subprocess, sys, tarfile, urllib.request, zipfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
