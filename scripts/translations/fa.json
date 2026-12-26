@@ -1,0 +1,11 @@
+{
+ "Latin": "لاتین",
+ "Cyrillic": "سیریلیک",
+ "&Details:": "&جزئیات:",
+ "&Writing system:": "&خط:",
+ "Small speaker": "بلندگوی کوچک",
+ "Tiny Voca voice manager": "مدیر صداهای Tiny Voca",
+ "It was imported from a file and cannot be downloaded again.": "از یک فایل وارد شده است و نمی‌توان دوباره آن را دانلود کرد.",
+ "This voice needs the program Node.js. Install it with your system's packages first.": "این صدا به برنامهٔ Node.js نیاز دارد. ابتدا آن را از بسته‌های سیستم خود نصب کنید.",
+ "All languages": "همهٔ زبان‌ها"
+}

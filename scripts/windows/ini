@@ -1,0 +1,13 @@
+schemaVersion = 25
+[update]
+	autoCheck = False
+	allowUsageStats = False
+	askedAllowUsageStats = True
+[general]
+	showWelcomeDialogAtStartup = False
+	loggingLevel = DEBUG
+	saveConfigurationOnExit = False
+[development]
+	enableScratchpadDir = True
+[speech]
+	synth = tinyVocaFast

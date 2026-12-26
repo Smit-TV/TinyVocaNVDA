@@ -1,0 +1,101 @@
+!	point d’exclamation	all
+"	guillemet	all
+#	dièse	some
+$	dollar	some
+%	pourcent	some
+&	et	some
+'	apostrophe	all
+(	parenthèse ouvrante	all
+)	parenthèse fermante	all
+*	astérisque	some
++	plus	some
+,	virgule	all
+-	tiret	all
+.	point	all
+/	slash	some
+:	deux-points	all
+;	point-virgule	all
+<	inférieur à	some
+=	égale	some
+>	supérieur à	some
+?	point d’interrogation	all
+@	arobase	some
+[	crochet ouvrant	all
+\	antislash	some
+]	crochet fermant	all
+^	circonflexe	some
+_	tiret bas	some
+`	accent grave	some
+{	accolade ouvrante	all
+|	ligne verticale	some
+}	accolade fermante	all
+~	tilde	some
+¡	point d’exclamation inversé	some
+¢	cent	some
+£	livre	some
+¥	yen	some
+§	section	some
+¨	diérèse	some
+©	copyright	some
+«	guillemet gauche	all
+¬	négation	some
+®	marque déposée	some
+°	degré	some
+±	plus-moins	some
+´	accent aigu	some
+¶	marque de paragraphe	some
+·	point médian	all
+»	guillemet droit	all
+¿	point d’interrogation inversé	some
+×	fois	some
+÷	divisé par	some
+،	virgule arabe	all
+؛	point-virgule arabe	all
+؟	point d’interrogation arabe	all
+‐	trait d’union	all
+–	tiret demi-cadratin	all
+—	tiret cadratin	all
+―	barre horizontale	all
+‘	apostrophe gauche	all
+’	apostrophe droite	all
+‚	apostrophe droite basse	all
+“	guillemet droit gauche	all
+”	guillemet droit droit	all
+„	guillemet droit bas	all
+†	obèle	some
+‡	double obèle	some
+•	puce	some
+…	points de suspension	all
+‧	point de coupure de mot	some
+‰	pour mille	some
+′	prime	some
+″	double prime	some
+‴	triple prime	some
+‸	caret	some
+※	marque de référence	some
+‼	double point d’exclamation	some
+‽	point exclarrogatif	some
+‾	trait suscrit	some
+⁂	astérisme	some
+⁄	barre oblique de fraction	some
+⁉	points d’exclamation et d’interrogation	some
+⁻	moins	some
+₢	cruzeiro	some
+₣	franc français	some
+₤	lire	some
+₥	mill	some
+₨	roupie	some
+₩	won	some
+€	euro	some
+₰	penny allemand	some
+₱	peso	some
+₳	austral	some
+₶	livre tournois	some
+₷	spesmilo	some
+₹	roupie indienne	some
+₽	rouble	some
+₿	bitcoin	some
+№	numéro	some
+℗	copyright phonographique	some
+™	marque commerciale déposée	some
+−	moins	some

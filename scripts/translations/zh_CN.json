@@ -1,0 +1,11 @@
+{
+ "Latin": "拉丁字母",
+ "Cyrillic": "西里尔字母",
+ "&Details:": "详细信息(&D):",
+ "&Writing system:": "文字系统(&W):",
+ "Small speaker": "小型扬声器",
+ "Tiny Voca voice manager": "Tiny Voca 语音管理器",
+ "It was imported from a file and cannot be downloaded again.": "它是从文件导入的，无法重新下载。",
+ "This voice needs the program Node.js. Install it with your system's packages first.": "此语音需要 Node.js 程序。请先从系统的软件包中安装它。",
+ "All languages": "所有语言"
+}

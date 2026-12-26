@@ -1,0 +1,11 @@
+{
+ "Latin": "Latinh",
+ "Cyrillic": "Kirin",
+ "&Details:": "&Chi tiết:",
+ "&Writing system:": "&Hệ chữ viết:",
+ "Small speaker": "Loa nhỏ",
+ "Tiny Voca voice manager": "Trình quản lý giọng nói Tiny Voca",
+ "It was imported from a file and cannot be downloaded again.": "Giọng này được nhập từ tệp và không thể tải xuống lại.",
+ "This voice needs the program Node.js. Install it with your system's packages first.": "Giọng này cần chương trình Node.js. Trước tiên hãy cài nó từ các gói của hệ thống.",
+ "All languages": "Tất cả ngôn ngữ"
+}

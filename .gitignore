@@ -1,0 +1,19 @@
+# Only the source is kept here: everything else in this folder (backups with settings, builds, recordings) stays out.
+/*
+!/.gitignore
+!/README.md
+!/addon/
+!/android/
+!/native/
+!/native-windows/
+!/scripts/
+/native/*
+!/native/vocaru_ffi/
+target/
+__pycache__/
+*.pyc
+nvda.ini
+*.nvda-addon
+*.onnx
+*.wav
+*.log

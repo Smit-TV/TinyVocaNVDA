@@ -1,0 +1,11 @@
+{
+ "Latin": "לטיני",
+ "Cyrillic": "קירילי",
+ "&Details:": "&פרטים:",
+ "&Writing system:": "מערכת &כתב:",
+ "Small speaker": "רמקול קטן",
+ "Tiny Voca voice manager": "מנהל הקולות של Tiny Voca",
+ "It was imported from a file and cannot be downloaded again.": "הוא יובא מקובץ ואי אפשר להוריד אותו שוב.",
+ "This voice needs the program Node.js. Install it with your system's packages first.": "הקול הזה צריך את התוכנה Node.js. התקינו אותה תחילה מחבילות המערכת.",
+ "All languages": "כל השפות"
+}

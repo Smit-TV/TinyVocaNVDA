@@ -1,0 +1,18 @@
+[package]
+name = "vocaru_ffi"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "C ABI over voca-ru-text (Russian text -> voca-ru token ids), for the Tiny Voca Fast add-on"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+voca-ru-text = { path = "../../build/dl-vocaru/voca-ru/crates/voca-ru-text" }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true

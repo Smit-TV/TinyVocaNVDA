@@ -1,0 +1,11 @@
+{
+ "Latin": "Latino",
+ "Cyrillic": "Cirílico",
+ "&Details:": "&Detalhes:",
+ "&Writing system:": "Sistema de &escrita:",
+ "Small speaker": "Altifalante pequeno",
+ "Tiny Voca voice manager": "Gestor de vozes Tiny Voca",
+ "It was imported from a file and cannot be downloaded again.": "Foi importada de um ficheiro e não pode ser transferida novamente.",
+ "This voice needs the program Node.js. Install it with your system's packages first.": "Esta voz precisa do programa Node.js. Instale-o primeiro a partir dos pacotes do seu sistema.",
+ "All languages": "Todos os idiomas"
+}

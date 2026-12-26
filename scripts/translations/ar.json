@@ -1,0 +1,11 @@
+{
+ "Latin": "اللاتينية",
+ "Cyrillic": "السيريلية",
+ "&Details:": "&التفاصيل:",
+ "&Writing system:": "&نظام الكتابة:",
+ "Small speaker": "مكبر صوت صغير",
+ "Tiny Voca voice manager": "مدير أصوات Tiny Voca",
+ "It was imported from a file and cannot be downloaded again.": "تم استيراده من ملف ولا يمكن تنزيله مرة أخرى.",
+ "This voice needs the program Node.js. Install it with your system's packages first.": "يحتاج هذا الصوت إلى برنامج Node.js. ثبّته أولا من حزم نظامك.",
+ "All languages": "كل اللغات"
+}

@@ -1,0 +1,11 @@
+{
+ "Latin": "Латиница",
+ "Cyrillic": "Кирилица",
+ "&Details:": "&Подробности:",
+ "This voice needs the program Node.js. Install it with your system's packages first.": "Този глас се нуждае от програмата Node.js. Първо я инсталирайте от пакетите на вашата система.",
+ "&Writing system:": "&Писменост:",
+ "Small speaker": "Малък високоговорител",
+ "Tiny Voca voice manager": "Мениджър на гласове Tiny Voca",
+ "It was imported from a file and cannot be downloaded again.": "Импортиран е от файл и не може да бъде изтеглен отново.",
+ "All languages": "Всички езици"
+}

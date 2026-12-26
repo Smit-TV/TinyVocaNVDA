@@ -1,0 +1,11 @@
+{
+ "Latin": "Λατινικό",
+ "Cyrillic": "Κυριλλικό",
+ "&Details:": "&Λεπτομέρειες:",
+ "&Writing system:": "Σύστημα &γραφής:",
+ "Small speaker": "Μικρό ηχείο",
+ "Tiny Voca voice manager": "Διαχείριση φωνών Tiny Voca",
+ "It was imported from a file and cannot be downloaded again.": "Εισήχθη από αρχείο και δεν μπορεί να ληφθεί ξανά.",
+ "This voice needs the program Node.js. Install it with your system's packages first.": "Αυτή η φωνή χρειάζεται το πρόγραμμα Node.js. Εγκαταστήστε το πρώτα από τα πακέτα του συστήματός σας.",
+ "All languages": "Όλες οι γλώσσες"
+}

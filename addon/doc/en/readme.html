@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Tiny Voca Fast</title></head>
+<body>
+<h1>Tiny Voca Fast</h1>
+<p>An offline speech synthesizer for NVDA on Windows and for Linda on Linux, in one add-on, with tiny-voca neural voices in 45 languages: Arabic (also Egyptian, Levantine and Saudi), Belarusian, Bengali, Bulgarian, Chinese, Danish, Dutch, English, Finnish, French, German (also Austrian), Greek, Gujarati, Hebrew, Hindi, Italian, Japanese, Kannada, Kazakh, Korean, Kurdish (Badini and Sorani), Luganda, Malagasy, Malayalam, Manipuri, Marathi, Odia, Persian, Polish, Portuguese (of Brazil and of Portugal), Punjabi, Russian, Sanskrit, Serbian, Sindhi, Sinhala, Spanish, Swahili, Tamil, Telugu, Turkish, Urdu, Uzbek and Vietnamese. The tiny-voca models have 4.5 million parameters and speak a short phrase in about 10 milliseconds on a laptop CPU; Tiny Vanya is larger (36 million) and takes about 20 to 60 milliseconds.</p>
+<h2>Voice manager</h2>
+<p>The add-on comes without voices. Open the screen reader's menu (NVDA+N), Tools, "Tiny Voca voice manager...". The list shows every voice package with its size and whether it is installed; Search, Language, Gender and Installed, above it, choose what the list shows: the search takes words of a voice's name or language, also the region ("arabic egypt"), and a language with voices of several regions is listed with each of them too. How many voices and packages were found is spoken. Install downloads the package from Hugging Face or GitHub (the English packages also fetch the English pronunciation dictionary, 5 MB, once); progress is spoken at 25, 50 and 75 percent, and the same button cancels. Remove deletes a package. "Play a sample" plays a recording of the voice chosen in the Voice list, before you download it. "Import a voice" installs a voice from a zip file with model.onnx and model.json (and decoder.onnx, where the voice has one), if the add-on has a text front end for its language. Every file is pinned to one revision of its repository and checked against its SHA-256 before it is kept. Packages are stored in the Linda configuration folder, tinyVocaFast/voices, so they stay when the add-on is updated. Until one package is installed, Linda will not switch to this synthesizer.</p>
+<p>"Remove all voices" deletes every package, also the voices you imported, which cannot be downloaded again. "Clear the cache" deletes the samples and the copies of the models that make voices load faster; both are made again when they are needed.</p>
+<h2>Voice settings</h2>
+<p>Choose an installed voice in the Voice list of the voice manager and press "Voice settings":</p>
+<ul>
+<li>Volume, pitch and speech rate of this voice, in percent of what they are by themselves. They are added to the screen reader's own settings, so a voice that is too quiet or too fast beside the others can be evened out.</li>
+<li>Smoother sound (Vocos): a second model makes the sound of the voice anew. It is downloaded once, 19 MB for all voices. The computer does about twice as much work for the voice, and speech may start a little later. The HD and neural voices have something like it inside, and do not offer it.</li>
+<li>Default voice for this alphabet: it reads all text in this writing system. If the screen reader's selected voice is of this alphabet, the selected voice changes. The box is checked only for a voice you chose yourself, and can always be unchecked.</li>
+<li>Try says a few sentences with the values as they are in the window, before you save them.</li>
+</ul>
+<h2>HD voices and speed</h2>
+<p>HD voices with 4, 5 or 6 in the name, Kazakh HD and Kokoro HD make their sound in parts, so a long sentence is heard as soon as its beginning is ready. Short phrases said lately are kept in memory (12 MB at most) and said again at once. After a voice was loaded for the first time a copy is kept that loads about four times faster.</p>
+<h2>Other languages</h2>
+<p>Each language is read with the text front end its model was made with; lib/tvf/frontends/SOURCES.md has the sources and licenses. They are the same as in Tiny Voca Fast for Android. Korean, Belarusian and the pocket-voices for Japanese and Chinese have front ends in JavaScript, which run without network, files or other programs. On Windows the add-on has all they need; on Linux they need the program Node.js (version 20 or later) or gjs on the computer.</p>
+<h2>What the add-on needs</h2>
+<ul>
+<li>Windows: NVDA 2026.1 or later (it is 64-bit), Windows 10 or later, a processor of the x86-64 kind. Windows on ARM has not been tried.</li>
+<li>Linux: Linda with Python 3.13 or 3.14, x86-64.</li>
+</ul>
+<p>Voices are kept in the folder tinyVocaFast of the screen reader's user configuration, so they stay when the add-on is updated.</p>
+<h2>Other writing systems</h2>
+<p>With "Read each alphabet with its own voice" on, each word is assigned to its writing system. A word in the selected voice's own script stays with that voice; a word in another script is read by the voice you chose for that script, or by a voice of the first language written in it that has a voice installed. Kazakh is told apart from Russian when a Kazakh voice is installed. A voice reads only its own language: text in a script that no installed voice reads is left out. Chinese characters beside Japanese kana are read by a Japanese voice; without one, the Chinese voice reads them and the kana are left out.</p>
+<h2>Voices</h2>
+<ul>
+<li>English F2 (female), English M2 (male): the original tiny-voca model by Muhammed Nazeem.</li>
+<li>English Assistant, News, Story and Promo, each female and male: tiny-voca-english by oddadmix.</li>
+<li>English Sobbie, female and male: SobbieTTS by PatnaikAshish.</li>
+<li>English Micro, 8 styles: micro-voca-english by oddadmix (a smaller model).</li>
+<li>Russian female (F) and male (M): tiny-voca-ru by egnch.</li>
+<li>English HD48, Fiato, Heart, Fenrir, Fraunhofer (32 speakers), Emma, Phoebe and Phoebe HD, Jessica HD and Adam HD.</li>
+<li>Tiny Vanya female (F1) and male (M1): tiny-vanya by region23. Russian with English words read in English inside Russian sentences; pronunciation from eSpeak NG. Uses the int8 copies of the model (v0.4.2 export, same text frontend as v0.4.14).</li>
+</ul>
+<h2>Settings</h2>
+<ul>
+<li>Rate: 0 is half speed, 50 is normal, 100 is 3 times faster. With rate boost, 100 is 6 times faster.</li>
+<li>Pitch and inflection change the voice height and how much the intonation moves.</li>
+<li>Read each alphabet with its own voice (on by default): words in Cyrillic are read by a Russian voice and words in Latin letters by an English voice, of the same gender as the selected voice. Numbers go with the word after them.</li>
+</ul>
+<h2>The Tiny Voca Fast category of the settings</h2>
+<ul>
+<li>Writing system, and Voice: which voice reads text in that writing system when the selected voice does not. Automatic takes the first language that has a voice.</li>
+<li>Use only voices I assigned (off by default): the add-on never takes another installed voice by itself. Only the voice selected in the screen reader, the voices chosen here for a writing system, and those chosen as English and Russian voice are heard. Text in an alphabet without an assigned voice may be left out. The lists then say "Not assigned" instead of "Automatic".</li>
+<li>Count repeated symbols (on by default): three or more of a symbol, or two or more of an emoji, are read once with their number, "5 backslash". Only symbols that the screen reader says at your punctuation level are counted. With this off, the screen reader itself still counts symbols from four in a row on.</li>
+<li>Improved math reading (on by default): English voices read formulas as they are said, 7x as "seven x", x^2 as "x squared".</li>
+<li>Long numbers as one number (on by default): when off, numbers of 7 digits or more are read digit by digit.</li>
+<li>Emoji reading (on by default): emoji that the screen reader itself does not name are named; when off they are skipped. It names emoji when "Unicode Consortium data" is on in its speech settings.</li>
+<li>Separate sentences to reduce latency (on by default), and the symbols that end a sentence when a space follows.</li>
+<li>Abbreviations: as written (default), or read in full, "max" as "maximum".</li>
+<li>Extra dictionary for English and for Russian: open-source pronunciation dictionaries, for the words the built-in one lacks or before it.</li>
+<li>Equalizer: presets, or five bands of your own.</li>
+</ul>
+<p>Symbols, capital letters and your own words are settings of the screen reader: Punctuation/symbol pronunciation, Voice, and Speech dictionaries.</p>
+<p>With automatic language switching in the speech settings, text marked as Russian or English also switches voice.</p>
+<h2>Licenses</h2>
+<p>Code: Apache-2.0. Models: Apache-2.0 (n4ze3m/tiny-voca, oddadmix/tiny-voca-english, PatnaikAshish/SobbieTTS, egnch/tiny-voca-ru). Tiny Vanya weights and stress dictionary: Dialogs OpenRAIL, which allows commercial use but carries use restrictions that pass on to anyone you share the model with; see models/ru-vanya/LICENSE-Dialogs-OpenRAIL.md. Its code: Apache-2.0.</p>
+<p>Libraries: ONNX Runtime (MIT), dizione (Apache-2.0), tiny-voca-ru (Apache-2.0), tiny-vanya (Apache-2.0), eSpeak NG via espeakng-loader (GPL-3.0), eSpeak NG with Egyptian Arabic by oddadmix (GPL-3.0; lib/native/README-espeak-arz.txt), phonemizer-fork (GPL-3.0), num2words (LGPL), attrs, cloudpickle, flatbuffers, protobuf, packaging, typing-extensions, dlinfo (permissive licenses). Russian stress data: MIT (RUAccent). English pronunciation data: CMUdict and homograph-data licenses, see models/en/phonemizer. pypinyin (MIT), catt-tashkeel (Apache-2.0). The pronunciation dictionaries' licenses are in data/dictionaries/NOTICE.txt, those of the other voices are shown in the voice manager. The Kurdish voices use the letter-to-sound converter of the AsoSoft Library (MIT, lib/tvf/frontends/licenses/ckb-AsoSoft-MIT.txt); the voices themselves are not for commercial use. lib/segments is a small stand-in written for this add-on.</p>
+<p>Speed-up libraries in lib/native: Rubber Band Library 4.0.0 (GPL-2.0-or-later), FFTW 3.3.11 (GPL-2.0-or-later), libsamplerate 0.2.2 (BSD-2-Clause), Sonic, NVDA fork (Apache-2.0). Licenses and source links are in lib/native. The Windows libraries are NumPy (BSD-3-Clause), QuickJS-ng (MIT), libsndfile (LGPL-2.1-or-later) and Windows builds of those above; lib/native/README-windows.txt has the list.</p>
+<p>Елена Соболева (Russian): GPL-3.0. Made from the recordings of the RHVoice voice created by Никита Харламов (Nikita Kharlamov), with his permission; based on tiny-voca-ru by egnch (Apache-2.0).</p>
+<h2>English voice and Russian voice</h2>
+<p>The voice settings (NVDA+Control+V) have a list for each language. Text in the other alphabet, and text the screen reader marks as the other language, is read by the voice chosen there. "Automatic" picks a voice of the same gender as the selected voice. The list for the selected voice's own language always shows that voice, and choosing another voice there changes the selected voice too.</p>
+<h2>Speed-up method</h2>
+<p>Above normal rate the voice is sped up after synthesis, at the same pitch. The method is chosen in the voice settings and in the settings ring: Sonic (default), Rubber Band faster engine, Rubber Band finer engine, smooth stretch (the model speaks up to 1.6x itself), or the model alone. Rate boost doubles the speed at every rate: normal becomes 2x, the top 6x.</p>
+</body></html>

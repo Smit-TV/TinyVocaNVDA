@@ -1,0 +1,11 @@
+{
+ "Latin": "Latinalainen",
+ "Cyrillic": "Kyrillinen",
+ "&Details:": "&Tiedot:",
+ "This voice needs the program Node.js. Install it with your system's packages first.": "Tämä ääni tarvitsee Node.js-ohjelman. Asenna se ensin järjestelmäsi paketeista.",
+ "&Writing system:": "&Kirjoitusjärjestelmä:",
+ "Small speaker": "Pieni kaiutin",
+ "Tiny Voca voice manager": "Tiny Voca -äänten hallinta",
+ "It was imported from a file and cannot be downloaded again.": "Se tuotiin tiedostosta, eikä sitä voi ladata uudelleen.",
+ "All languages": "Kaikki kielet"
+}

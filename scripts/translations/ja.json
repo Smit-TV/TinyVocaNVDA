@@ -1,0 +1,11 @@
+{
+ "Latin": "ラテン文字",
+ "Cyrillic": "キリル文字",
+ "&Details:": "詳細(&D):",
+ "&Writing system:": "文字体系(&W):",
+ "Small speaker": "小型スピーカー",
+ "Tiny Voca voice manager": "Tiny Voca 音声マネージャー",
+ "It was imported from a file and cannot be downloaded again.": "ファイルからインポートしたもので、再ダウンロードはできません。",
+ "This voice needs the program Node.js. Install it with your system's packages first.": "この音声にはプログラム Node.js が必要です。先にシステムのパッケージからインストールしてください。",
+ "All languages": "すべての言語"
+}

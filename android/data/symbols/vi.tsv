@@ -1,0 +1,101 @@
+!	chấm than	all
+"	ngoặc kép	all
+#	thăng	some
+$	đô la	some
+%	phần trăm	some
+&	và	some
+'	nháy đơn	all
+(	mở ngoặc	all
+)	đóng ngoặc	all
+*	sao	some
++	cộng	some
+,	phẩy	all
+-	gạch ngang	all
+.	chấm	all
+/	gạch chéo	some
+:	hai chấm	all
+;	chấm phẩy	all
+<	nhỏ hơn	some
+=	bằng	some
+>	lớn hơn	some
+?	chấm hỏi	all
+@	a còng	some
+[	mở ngoặc vuông	all
+\	gạch chéo ngược	some
+]	đóng ngoặc vuông	all
+^	mũ	some
+_	gạch dưới	some
+`	dấu huyền	some
+{	mở ngoặc nhọn	all
+|	dấu sổ thẳng	some
+}	đóng ngoặc nhọn	all
+~	ngã	some
+¡	dấu chấm than ngược	some
+¢	xu	some
+£	bảng Anh	some
+¥	Yên Nhật	some
+§	mục	some
+¨	dấu tách đôi	some
+©	bản quyền	some
+«	dấu ngoặc kép trái	all
+¬	dấu phủ định	some
+®	đã đăng ký	some
+°	độ	some
+±	cộng trừ	some
+´	dấu sắc	some
+¶	dấu ngắt đoạn	some
+·	dấu chấm giữa dòng	all
+»	dấu ngoặc kép phải	all
+¿	dấu hỏi ngược	some
+×	nhân	some
+÷	chia	some
+،	dấu phẩy ả rập	all
+؛	dấu chấm phẩy ả rập	all
+؟	dấu hỏi ả rập	all
+‐	dấu gạch nối	all
+–	dấu gạch ngắn	all
+—	dấu gạch dài	all
+―	dấu gạch ngang dài	all
+‘	dấu móc lửng trái	all
+’	dấu móc lửng phải	all
+‚	dấu móc dưới phải	all
+“	dấu nháy kép trái	all
+”	dấu nháy kép phải	all
+„	dấu nháy kép dưới phải	all
+†	biểu tượng kiếm ngược	some
+‡	biểu tượng song kiếm	some
+•	dấu đầu câu	some
+…	ba chấm	all
+‧	dấu chấm nối	some
+‰	phần nghìn	some
+′	dấu nháy	some
+″	dấu nháy kép	some
+‴	dấu nháy ba	some
+‸	dấu sót	some
+※	dấu tham chiếu	some
+‼	hai dấu chấm than	some
+‽	dấu hỏi than	some
+‾	đường trên đầu	some
+⁂	dấu chia văn bản	some
+⁄	dấu gạch chéo phân số	some
+⁉	dấu chấm than và dấu chấm hỏi	some
+⁻	trừ	some
+₢	cruzeiro	some
+₣	đồng franc Pháp	some
+₤	lira	some
+₥	mill	some
+₨	rupee	some
+₩	won	some
+€	euro	some
+₰	xu Đức	some
+₱	peso	some
+₳	austral	some
+₶	đồng livre	some
+₷	đồng spesmilo	some
+₹	rupee Ấn Độ	some
+₽	rúp	some
+₿	bitcoin	some
+№	số	some
+℗	bản quyền ghi âm	some
+™	nhãn hiệu	some
+−	trừ	some

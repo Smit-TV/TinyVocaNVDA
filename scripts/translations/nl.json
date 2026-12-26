@@ -1,0 +1,11 @@
+{
+ "Latin": "Latijn",
+ "Cyrillic": "Cyrillisch",
+ "&Details:": "&Details:",
+ "&Writing system:": "&Schrift:",
+ "Small speaker": "Kleine luidspreker",
+ "Tiny Voca voice manager": "Tiny Voca-stembeheer",
+ "It was imported from a file and cannot be downloaded again.": "De stem is uit een bestand geïmporteerd en kan niet opnieuw worden gedownload.",
+ "This voice needs the program Node.js. Install it with your system's packages first.": "Deze stem heeft het programma Node.js nodig. Installeer het eerst uit de pakketten van uw systeem.",
+ "All languages": "Alle talen"
+}

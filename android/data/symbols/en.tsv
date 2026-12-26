@@ -1,0 +1,102 @@
+!	exclamation mark	all
+"	quote	all
+#	hash	some
+$	dollar	some
+%	percent	some
+&	and	some
+'	apostrophe	all
+(	left paren	all
+)	right paren	all
+*	asterisk	some
++	plus	some
+,	comma	all
+-	dash	all
+.	period	all
+/	slash	some
+:	colon	all
+;	semicolon	all
+<	less than	some
+=	equals	some
+>	greater than	some
+?	question mark	all
+@	at	some
+[	left bracket	all
+\	backslash	some
+]	right bracket	all
+^	caret	some
+_	underscore	some
+`	backtick	some
+{	left brace	all
+|	vertical bar	some
+}	right brace	all
+~	tilde	some
+¡	inverted exclamation mark	some
+¢	cent	some
+£	pound	some
+¥	yen	some
+§	section	some
+¨	diaeresis	some
+©	copyright	some
+«	left angle quote	all
+¬	not	some
+®	registered	some
+°	degree	some
+±	plus minus	some
+´	acute accent	some
+¶	paragraph mark	some
+·	middle dot	all
+»	right angle quote	all
+¿	inverted question mark	some
+×	times	some
+÷	divided by	some
+،	arabic comma	all
+؛	arabic semicolon	all
+؟	arabic question mark	all
+‐	hyphen	all
+–	en dash	all
+—	em dash	all
+―	horizontal bar	all
+‘	left apostrophe	all
+’	right apostrophe	all
+‚	low right apostrophe	all
+“	left quotation mark	all
+”	right quotation mark	all
+„	low right quotation mark	all
+†	dagger	some
+‡	double dagger	some
+•	bullet	some
+…	ellipsis	all
+‧	hyphenation point	some
+‰	per mille	some
+′	prime	some
+″	double prime	some
+‴	triple prime	some
+‸	caret	some
+※	reference mark	some
+‼	double exclamation mark	some
+‽	interrobang	some
+‾	overline	some
+⁂	asterism	some
+⁄	fraction slash	some
+⁉	exclamation question mark	some
+⁻	minus	some
+₢	cruzeiro	some
+₣	french franc	some
+₤	lira	some
+₥	mill	some
+₨	rupee	some
+₩	won	some
+€	euro	some
+₰	german penny	some
+₱	peso	some
+₳	austral	some
+₶	livre tournois	some
+₷	spesmilo	some
+₹	indian rupee	some
+₽	ruble	some
+₿	bitcoin	some
+№	number	some
+℗	sound recording copyright	some
+™	trademark	some
+−	minus	some
+․	dot	all

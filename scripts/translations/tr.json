@@ -1,0 +1,11 @@
+{
+ "Latin": "Latin",
+ "Cyrillic": "Kiril",
+ "&Details:": "&Ayrıntılar:",
+ "&Writing system:": "&Yazı sistemi:",
+ "Small speaker": "Küçük hoparlör",
+ "Tiny Voca voice manager": "Tiny Voca ses yöneticisi",
+ "It was imported from a file and cannot be downloaded again.": "Bir dosyadan içe aktarıldı ve yeniden indirilemez.",
+ "This voice needs the program Node.js. Install it with your system's packages first.": "Bu ses Node.js programına ihtiyaç duyar. Önce sisteminizin paketlerinden kurun.",
+ "All languages": "Tüm diller"
+}

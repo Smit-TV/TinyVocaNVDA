@@ -1,0 +1,11 @@
+{
+ "Latin": "Латын",
+ "Cyrillic": "Кирилл",
+ "&Details:": "&Толығырақ:",
+ "&Writing system:": "&Жазу жүйесі:",
+ "Small speaker": "Шағын динамик",
+ "Tiny Voca voice manager": "Tiny Voca дауыс менеджері",
+ "It was imported from a file and cannot be downloaded again.": "Ол файлдан импортталған, оны қайта жүктеп алу мүмкін емес.",
+ "This voice needs the program Node.js. Install it with your system's packages first.": "Бұл дауысқа Node.js бағдарламасы керек. Алдымен оны жүйеңіздің пакеттерінен орнатыңыз.",
+ "All languages": "Барлық тілдер"
+}

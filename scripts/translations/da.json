@@ -1,0 +1,11 @@
+{
+ "Latin": "Latinsk",
+ "Cyrillic": "Kyrillisk",
+ "&Details:": "&Detaljer:",
+ "This voice needs the program Node.js. Install it with your system's packages first.": "Denne stemme kræver programmet Node.js. Installér det først fra systemets pakker.",
+ "&Writing system:": "&Skriftsystem:",
+ "Small speaker": "Lille højttaler",
+ "Tiny Voca voice manager": "Tiny Voca-stemmehåndtering",
+ "It was imported from a file and cannot be downloaded again.": "Den blev importeret fra en fil og kan ikke hentes igen.",
+ "All languages": "Alle sprog"
+}
